@@ -1,5 +1,13 @@
 # Computational Analysis of tRNA-Derived Fragments in Papillary Renal Cell Carcinoma
 
+## Revised analysis (v2.0.0)
+
+[Download the revised analysis and supporting data](https://github.com/namtnguyen2022/KIRP-tRF-analysis/releases/tag/v2.0.0). The release asset **KIRP_revision_v2.0.0.zip** contains the processed expression matrices, specimen manifests, scripts, final figures, and supporting Tables S1–S22.
+
+In 34 patient-matched tumor–normal pairs, all five highlighted MET-associated fragments had lower expression in tumors. The lead fragment was detected in 288 of 290 tumors. Its unadjusted MET correlation was −0.388 across all tumors and −0.384 among tumors with detected expression. In the 150 tumors with genomic purity, continuous MET copy number, and historical histology available, adjustment weakened the association from −0.434 to −0.308 (FDR 0.016). Two alternative subtype analyses fell short of FDR 0.05. All results are from one TCGA cohort.
+
+The sections below document the original analysis. For the revised estimates, survival cohort, figures, and reproducible workflow, use the versioned release.
+
 ## Overview
 
 This repository contains all analysis scripts for a computational study of tRNA-derived fragment (tRF) dysregulation in papillary renal cell carcinoma (KIRP) using publicly available TCGA data. The pipeline integrates MINTbase v2.0 tRF expression profiles with GDC RNA-sequencing gene expression and clinical data to identify candidate tRF biomarkers and tRF–mRNA regulatory interactions.
